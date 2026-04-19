@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Wirtualne środowiska
+venv/
+env/
+ENV/
+.venv/
+
+# Dystrybucja / pakowanie
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / edytory
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Pliki środowiskowe (sekrety!)
+.env
+.env.local
+*.key
+
+# Modele ML i artefakty (duże pliki binarne)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Wyjątki - modele potrzebne do działania aplikacji
+!best_model.pkl
+!preprocessor.pkl
+!feature_info.pkl
+
+# Wygenerowane wykresy / wyniki
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
+
+# Logi
+*.log
+logs/
+
+# Cache testów
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit
+.streamlit/secrets.toml
